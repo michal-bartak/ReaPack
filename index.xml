@@ -288,10 +288,11 @@ in read-only mode.]]></changelog>
       <version name="1.2.0" author="Michal MaXyM Bartak" time="2026-12-03T13:52:57Z">
         <changelog><![CDATA[- Added: Short ramps option (Options > Gradients). A gradient over few
   objects takes the first shades of a longer one, to keep neighbours close
-  in colour. Default: up to 4.
+  in colour. Default: 4.
 
-Gradients over two or three objects change colour in existing projects at
-the next apply. To keep the previous colours, set Short ramps to off.]]></changelog>
+In existing projects, the next time the rules are applied to them, the
+default (4) will be applied. To keep the previous colours, set Options >
+Gradients > Short ramps to off before opening those projects.]]></changelog>
         <source main="main" file="../MXM_AutoColor/MXM_AutoColor_GUI.lua">https://github.com/michal-bartak/Reaper-AutoColor/raw/1.2.0/Reaper/Scripts/MXM_AutoColor/MXM_AutoColor_GUI.lua</source>
         <source main="main" file="../MXM_AutoColor/MXM_AutoColor_AutoToggle.lua">https://github.com/michal-bartak/Reaper-AutoColor/raw/1.2.0/Reaper/Scripts/MXM_AutoColor/MXM_AutoColor_AutoToggle.lua</source>
         <source file="../MXM_AutoColor/MXM_AutoColor_ApplyAll.lua">https://github.com/michal-bartak/Reaper-AutoColor/raw/1.2.0/Reaper/Scripts/MXM_AutoColor/MXM_AutoColor_ApplyAll.lua</source>
